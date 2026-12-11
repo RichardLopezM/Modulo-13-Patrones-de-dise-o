@@ -1,0 +1,23 @@
+[tool.poetry]
+name = "lab-patterns-pricing"
+version = "0.1.0"
+description = "Laboratorio de patrones Strategy, Decorator de cache y Adapter con pytest"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.12"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3.0"
+mypy = "^1.13.0"
+black = "^24.10.0"
+
+[tool.black]
+line-length = 88
+target-version = ["py312"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+mypy_path = "."
+explicit_package_bases = true
